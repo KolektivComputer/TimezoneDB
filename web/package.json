@@ -17,7 +17,7 @@
 		"@vueuse/core": "^9.10.0",
 		"pinia": "^2.0.33",
 		"pinia-plugin-persistedstate": "^3.0.2",
-		"prismjs": "^1.29.0",
+		"prismjs": "^1.30.0",
 		"sass": "^1.60.0",
 		"vue": "^3.2.45",
 		"vue-multiselect": "^3.5.0",
