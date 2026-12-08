@@ -3833,8 +3833,8 @@ node-fetch@3.2.10:
     formdata-polyfill "^4.0.10"
 
 node-forge@^1.3.0, node-forge@^1.3.1:
-  version "1.4.3"
-  resolved "https://registry.yarnpkg.com/node-forge/-/node-forge-1.4.3.tgz#5dc578529ac8e162f58038c6673337cabfab3277"
+  version "1.4.4"
+  resolved "https://registry.yarnpkg.com/node-forge/-/node-forge-1.4.4.tgz#4f4c87f12432a21acc61fff9a0a00803e19d46da"
 
 node-notifier@10.0.1:
   version "10.0.1"
